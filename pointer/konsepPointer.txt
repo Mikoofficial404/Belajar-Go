@@ -1,0 +1,13 @@
+Konsep Pointer
+Pointer terdiri dari dua komponen utama:
+
+Alamat memori: Lokasi fisik data di memori (dinyatakan dengan heksadesimal)
+Nilai yang disimpan: Data sebenarnya yang tersimpan di alamat tersebut
+Ilustrasi:
+
+plaintext
+
+Variabel:    x = 10  
+Alamat memori: 0xc00001a0f8  
+Pointer:    p = 0xc00001a0f8  
+Nilai di p: *p = 10  

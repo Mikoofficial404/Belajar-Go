@@ -1,0 +1,6 @@
+Kesimpulan
+Pointer menyimpan alamat memori, bukan nilai sebenarnya.
+& mengambil alamat variabel, * mengakses nilai di alamat tersebut.
+Pointer memungkinkan pass by reference untuk mengubah data asli.
+Pointer ke struct dapat diakses dengan sintaksis otomatis (tanpa * manual).
+Pointer ke pointer memungkinkan akses multi-level ke nilai.

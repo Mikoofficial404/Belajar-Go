@@ -1,0 +1,3 @@
+Baris pertama
+Hello
+Umur saya: 30 tahun

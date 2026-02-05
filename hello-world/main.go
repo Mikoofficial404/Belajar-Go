@@ -7,9 +7,8 @@ import (
 	"time"
 )
 
-func main(){
+func main() {
 	f.Println("Hello World!")
 	f.Println(math.Pi)
 	f.Println("Sekarang Waktu", time.Now())
-
 }

@@ -1,0 +1,6 @@
+Kesimpulan
+
+    Error di Go ditangani secara eksplisit melalui tipe error.
+    Selalu periksa nilai error setelah pemanggilan fungsi.
+    panic/recover adalah alat terakhir untuk situasi kritis.
+    Berikan informasi error yang jelas sesuai konteks.
